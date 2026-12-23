@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic[email]
+pydantic-settings
+sqlalchemy
+qdrant-client
+redis
+openai
+pypdf
+# tests
+pytest
+httpx
+fakeredis
+mypy
+ruff
